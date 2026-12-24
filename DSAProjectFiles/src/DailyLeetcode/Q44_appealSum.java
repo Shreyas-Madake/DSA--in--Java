@@ -1,5 +1,7 @@
 package DailyLeetcode;
 
+import java.util.Arrays;
+
 public class Q44_appealSum {
     // vvvi string q here we need to make a math formula
     // istead of calululating all string we will chek the that the distint character occured in how many substrings
